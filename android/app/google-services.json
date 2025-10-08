@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "53442334851",
+    "firebase_url": "https://carcodeeg-4b5f6-default-rtdb.firebaseio.com",
+    "project_id": "carcodeeg-4b5f6",
+    "storage_bucket": "carcodeeg-4b5f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53442334851:android:5c7650a95ffd758e584bb6",
+        "android_client_info": {
+          "package_name": "com.campony.carcode_eg"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "53442334851-9156aonl463ncv82te1jfg8j37p8imnd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.campony.carcode_eg",
+            "certificate_hash": "29ab59b7c1f7dd34d094b82213e466a959f4fb35"
+          }
+        },
+        {
+          "client_id": "53442334851-c0nj3or0076vlbtph3s7gv1g2q0au4mv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYKAwGJFNP1C6lh8c6k81jyZ2k3hAeCK4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "53442334851-c0nj3or0076vlbtph3s7gv1g2q0au4mv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

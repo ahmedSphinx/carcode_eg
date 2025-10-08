@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - uses: subosito/flutter-action@v2
+      with:
+        flutter-version: '3.24.0'
+
+    - run: flutter pub get
+
+    - run: flutter analyze
+
+    - run: flutter test
+
+    - run: flutter build apk --release
+
+  admin_test:
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - uses: subosito/flutter-action@v2
+      with:
+        flutter-version: '3.24.0'
+
+    - run: cd admin_panel && flutter pub get
+
+    - run: cd admin_panel && flutter analyze
+
+    - run: cd admin_panel && flutter test
+
+    - run: cd admin_panel && flutter build web --release

@@ -1,0 +1,57 @@
+{
+  "1HG": {
+    "country": "United States",
+    "manufacturer": "Honda",
+    "commonModels": ["Civic", "Accord", "CR-V"]
+  },
+  "WVW": {
+    "country": "Germany",
+    "manufacturer": "Volkswagen",
+    "commonModels": ["Golf", "Passat", "Polo"]
+  },
+  "1FT": {
+    "country": "United States",
+    "manufacturer": "Ford",
+    "commonModels": ["F-150", "Explorer"]
+  },
+  "JM1": {
+    "country": "Japan",
+    "manufacturer": "Mazda",
+    "commonModels": ["Mazda3", "CX-5"]
+  },
+  "WBA": {
+    "country": "Germany",
+    "manufacturer": "BMW",
+    "commonModels": ["3 Series", "5 Series"]
+  },
+  "VF1": {
+    "country": "France",
+    "manufacturer": "Renault",
+    "commonModels": ["Clio", "Megane"]
+  },
+  "YV1": {
+    "country": "Sweden",
+    "manufacturer": "Volvo",
+    "commonModels": ["XC90", "S60"]
+  },
+  "ZFA": {
+    "country": "Italy",
+    "manufacturer": "Fiat",
+    "commonModels": ["500", "Panda"]
+  },
+  "SAL": {
+    "country": "United Kingdom",
+    "manufacturer": "Land Rover",
+    "commonModels": ["Range Rover", "Discovery"]
+  },
+  "KL1": {
+    "country": "South Korea",
+    "manufacturer": "Chevrolet (Daewoo)",
+    "commonModels": ["Aveo", "Cruze"]
+  },
+  "5N1": {
+    "country": "United States",
+    "manufacturer": "Nissan",
+    "commonModels": ["Altima", "Sentra", "Rogue"]
+  }
+}
